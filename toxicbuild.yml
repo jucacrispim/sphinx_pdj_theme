@@ -24,5 +24,9 @@ builders:
         command: ./build-scripts/create_package.sh
         stop_on_fail: true
 
+      - name: Test wheel installation
+        command: bash build-scripts/test_package.sh
+        stop_on_fail: true
+
       - name: Upload to pdj pypi
         command: ./build-scripts/upload_to_pdj.sh
